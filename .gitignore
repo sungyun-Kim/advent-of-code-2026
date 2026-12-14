@@ -1,5 +1,9 @@
 .gradle
-.idea
+**/.idea/*
+!/.idea/fileTemplates/
+/.idea/fileTemplates/*
+!/.idea/fileTemplates/Advent of Code.kt
+!/.idea/fileTemplates/Advent of Code.kt.child.*.txt
 .kotlin/
 build
 src/**/*.txt
